@@ -11,13 +11,19 @@
   "theme_color": "#214c3e",
   "icons": [
     {
-      "src": "./kunlun-icon-v108-192.png",
+      "src": "./kunlun-icon-v109-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./kunlun-icon-v109-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./kunlun-icon-v108-512.png",
+      "src": "./kunlun-icon-v109-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
